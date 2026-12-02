@@ -6,7 +6,8 @@
 
 ✍️ I write about software, AI, independent building, and long-term thinking.
 
-🔗 [mufeng.blog](https://mufeng.blog)
+Writeing [mufeng.blog](https://mufeng.blog)
+Building [makevane.com](https://makevane.com)
 
 📫 Find me on X: [@mufenglabs](https://x.com/mufenglabs)
 
